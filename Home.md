@@ -2,6 +2,6 @@ The [django-rea](https://github.com/django-rea) organization is created in aim t
 
 The project starts from the [https://github.com/valnet/valuenetwork](valuenetwork) project, centered around [http://valuenetwork.referata.com/wiki/Main_Page](Open Value Networks). This evolved into a NRP gravitating towards openness and transparency. As we understand somebody's needs might be different than those we have been using it for thus this project. Which is born to create a set of modular apps on which to develop business apps. In a sense it's another framework in your toolbox.
 
-In **django-rea** we are going a step forward generalizing and modularizing the previous projects since we think and understand [REA modelling](https://msu.edu/~mccarth4/) provides and invaluable asset in business driven applications.
+In **django-rea** we are going a step forward generalizing and modularizing the previous projects since we think and understand [REA modelling](https://msu.edu/~mccarth4/) provides an invaluable asset in business driven applications.
 
 We encourage everyone to participate.
